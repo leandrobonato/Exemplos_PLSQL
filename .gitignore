@@ -1,0 +1,30 @@
+# =============================================================================
+# Arquivos de dados de timezone da Oracle (DSTv*)
+# São distribuídos pela própria Oracle (patch/OTN) e pesam ~30 MB.
+# Não versionar: baixe-os e coloque em scripts/timezone/dados/.
+# =============================================================================
+scripts/timezone/dados/
+*.dat
+
+# --- Saídas geradas pelos scripts SQL*Plus / SQLcl ---
+recria_objetos_gerado.sql
+*.lst
+*.spool
+spool*.txt
+
+# --- Logs e temporários ---
+*.log
+*.tmp
+*.trc
+*.bak
+*.swp
+
+# --- Editores / IDE ---
+.idea/
+.vscode/
+*.iml
+
+# --- Sistema operacional ---
+Thumbs.db
+Desktop.ini
+.DS_Store
